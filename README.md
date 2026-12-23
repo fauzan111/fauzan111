@@ -2,7 +2,7 @@
 
 **AI Engineer building LLM agents that are measured before they're trusted.** Based in Milan, open to relocating.
 
-I work on the part that comes after the demo: grading agent answers against ground truth, stopping bad actions before they run, and handing off to a human when confidence is low. About 4+ years in data and ML, most recently as ML & AI Engineer at GEKO S.p.A. and before that as Data Analyst at LTIMindtree. MSc Data Science, University of Naples Federico II.
+I work on the part that comes after the demo: grading agent answers against ground truth, stopping bad actions before they run, and handing off to a human when confidence is low. About 4 years in data and ML, most recently as ML & AI Engineer at GEKO S.p.A. and before that as Data Analyst at LTIMindtree. MSc Data Science, University of Naples Federico II.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-analyzewithfauzan.com-1F6FEB?style=flat-square)](https://www.analyzewithfauzan.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fauzan_Ejaz-0A66C2?style=flat-square)](https://www.linkedin.com/in/fauzan-ejaz-099931205/)
