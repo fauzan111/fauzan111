@@ -1,6 +1,6 @@
 # Fauzan Ejaz
 
-**AI Engineer building LLM agents that are measured before they're trusted.** Based in Milan, open to relocating.
+**AI Engineer building LLM agents that are measured before they're trusted.** Based in Milan/Naples, open to relocating all over Italy.
 
 I work on the part that comes after the demo: grading agent answers against ground truth, stopping bad actions before they run, and handing off to a human when confidence is low. About 4 years in data and ML, most recently as ML & AI Engineer at GEKO S.p.A. and before that as Data Analyst at LTIMindtree. MSc Data Science, University of Naples Federico II.
 
